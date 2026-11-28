@@ -56,8 +56,8 @@ package name (`com.bsck.eng_story.pro`).
 4. Upload the `.aab` to a Production (or testing) release. Opt in to Play App Signing.
 5. Fill in the store listing: title, short and full description, icon (512x512), feature graphic, phone screenshots.
 6. Complete content rating, target audience (not designed for children), and the Ads declaration ("No ads").
-7. Data safety: "No data collected or shared". The app only uses the network to send tapped words/pages
-   to Google Translate; declare this in the form's notes if asked.
+7. Data safety: no personal data is collected, but tapped words/pages are sent to Google Translate.
+   Declare this as shared "App activity / other user-generated content" (for app functionality) and verify in the form.
 8. Add the privacy policy URL (publish `PRIVACY.md`, for example via GitHub Pages or a Gist) and the paid-app
    merchant/payments profile.
 9. Submit for review.
