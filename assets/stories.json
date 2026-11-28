@@ -1,0 +1,22 @@
+[
+  {
+    "title": "The Lost Umbrella",
+    "author": "Placeholder Author",
+    "level": "Beginner",
+    "body": [
+      "It was a rainy morning. Tom walked to school with his red umbrella.",
+      "At lunch, he could not find it. \"Where is my umbrella?\" he asked.",
+      "A girl smiled and said, \"I found it near the door.\" Tom said thank you and they became friends."
+    ]
+  },
+  {
+    "title": "The Lighthouse Keeper",
+    "author": "Placeholder Author",
+    "level": "Intermediate",
+    "body": [
+      "For thirty years, Martin had climbed the narrow staircase of the lighthouse every evening, lighting the lamp that guided the fishing boats home.",
+      "One stormy night, the lamp flickered and died. Martin, though his knees ached, hurried down to the cellar to fetch the spare part.",
+      "By dawn, the boats had all returned safely, and the villagers gathered to thank the quiet man who had never asked for anything in return."
+    ]
+  }
+]
