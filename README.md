@@ -62,6 +62,13 @@ package name (`com.bsck.eng_story.pro`).
    merchant/payments profile.
 9. Submit for review.
 
+### CI build
+
+`.github/workflows/android.yml` builds the .aab on every push to master (or manually). For a Play-uploadable
+(signed) bundle, add these repository secrets: `ANDROID_KEYSTORE_BASE64` (create with `base64 -w0 upload.keystore`),
+`ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`. Without them the build still runs,
+but it is debug-signed and the run shows a warning.
+
 ## Layout
 
 ```
