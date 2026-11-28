@@ -117,7 +117,7 @@ Yeni başlıyor da olsan ileri düzey metinler de okusan, English Story Pro yeni
 | Feature graphic | `docs/play-store/graphics/feature-graphic-1024x500.png` | 1024x500 PNG/JPEG |
 | Phone screenshots (en az 2, önerilen 4-8) | `docs/play-store/graphics/screenshot-*.png` (ör. ana liste, okuma ekranı, kelime çevirisi, dil seçimi) | 16:9 ya da 9:16, kenar 320-3840 px |
 
-Ekran görüntüleri gerçek uygulamadan alınmalı; uydurma derecelendirme, kullanıcı sayısı ya da ödül yazısı eklenmemeli. `[BOŞ]` Dosyalar hazır olunca yolları doğrula.
+Ekran görüntüleri gerçek uygulamadan alınmalı; uydurma derecelendirme, kullanıcı sayısı ya da ödül yazısı eklenmemeli. Dosyalar: docs/play-store/graphics/
 
 ---
 
@@ -127,12 +127,11 @@ Ekran görüntüleri gerçek uygulamadan alınmalı; uydurma derecelendirme, kul
 |---|---|
 | App category | **Application > Education** (alternatif: Books & Reference) |
 | Tags (öneri, en çok 5) | Language learning, Reading, Education, Stories, Translation (Console listesinden en yakın olanları seç) |
-| Contact email | `[BOŞ - sahibi doldurur: destek e-postası]` (PRIVACY.md içindeki iletişim satırına da aynısı yazılmalı) |
+| Contact email | `bsckbilgi@gmail.com` |
 | Website (isteğe bağlı) | `[BOŞ - isteğe bağlı]` |
 | Phone (isteğe bağlı) | boş bırak |
 | Privacy policy URL | `https://github.com/theritalin/eng_story/blob/master/PRIVACY.md` |
 
-Not: PRIVACY.md sonundaki "Contact: add your support email here" satırı yayından önce doldurulmalı.
 
 ---
 
@@ -148,7 +147,7 @@ URL: `https://github.com/theritalin/eng_story/blob/master/PRIVACY.md`
 **All functionality in my app is available without any access restrictions.** (Giriş/hesap yok.)
 
 ### 4.4 Content rating (IARC anketi)
-- E-posta: `[BOŞ - destek e-postası]`
+- E-posta: `bsckbilgi@gmail.com`
 - Category: **Reference, News, or Educational**
 - Violence: No
 - Sexual content / nudity: No
@@ -257,8 +256,8 @@ English Story Pro ilk sürüm.
 - [ ] Yeni uygulama oluşturuldu: Paid, App, en-US (kalıcı seçim onaylandı)
 - [ ] en-US ve tr-TR kısa/uzun açıklamalar yapıştırıldı
 - [ ] icon-512.png, feature-graphic-1024x500.png ve en az 2 telefon ekran görüntüsü yüklendi
-- [ ] Kategori Education; iletişim e-postası `[BOŞ]` dolduruldu
-- [ ] PRIVACY.md içindeki iletişim satırı gerçek e-posta ile güncellendi
+- [ ] Kategori Education; iletişim e-postası `bsckbilgi@gmail.com` girildi
+- [x] PRIVACY.md iletişim satırı dolu (bsckbilgi@gmail.com)
 - [ ] Gizlilik politikası URL'si eklendi
 - [ ] Ads: No; App access: kısıtsız; News: No; Government: No; Financial: yok; Health: No
 - [ ] IARC anketi dolduruldu, derecelendirme alındı

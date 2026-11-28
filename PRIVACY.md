@@ -15,4 +15,4 @@ Reading stories works offline.
 
 **Children:** the app does not knowingly collect any information from anyone.
 
-Contact: add your support email here before publishing.
+Contact: bsckbilgi@gmail.com
