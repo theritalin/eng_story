@@ -1,0 +1,79 @@
+name: Android AAB
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      KS_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+      KS_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+      KS_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+      KS_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npx jest
+      - run: npx expo prebuild --platform android --no-install --clean
+
+      - name: Prepare signing
+        id: signing
+        run: |
+          if [ -n "$KS_BASE64" ] && [ -n "$KS_PASSWORD" ] && [ -n "$KS_ALIAS" ] && [ -n "$KS_KEY_PASSWORD" ]; then
+            echo "$KS_BASE64" | base64 -d > "$RUNNER_TEMP/upload.keystore"
+            cat > "$RUNNER_TEMP/sign.init.gradle" <<'GRADLE'
+          allprojects {
+            afterEvaluate { p ->
+              if (p.plugins.hasPlugin('com.android.application')) {
+                p.android {
+                  signingConfigs {
+                    ci {
+                      storeFile file(System.getenv('CI_KS_PATH'))
+                      storePassword System.getenv('KS_PASSWORD')
+                      keyAlias System.getenv('KS_ALIAS')
+                      keyPassword System.getenv('KS_KEY_PASSWORD')
+                    }
+                  }
+                  buildTypes {
+                    release { signingConfig signingConfigs.ci }
+                  }
+                }
+              }
+            }
+          }
+          GRADLE
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning title=Unsigned AAB::Signing secrets are missing. The AAB is signed with the debug key and is NOT Play-uploadable."
+          fi
+
+      - name: Build release bundle
+        working-directory: android
+        env:
+          CI_KS_PATH: ${{ runner.temp }}/upload.keystore
+        run: |
+          if [ "${{ steps.signing.outputs.signed }}" = "true" ]; then
+            ./gradlew bundleRelease --no-daemon --init-script "$RUNNER_TEMP/sign.init.gradle"
+          else
+            ./gradlew bundleRelease --no-daemon
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: english-story-pro-aab
+          path: android/app/build/outputs/bundle/release/*.aab
+          if-no-files-found: error
