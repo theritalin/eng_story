@@ -3,7 +3,7 @@
 Read English short stories and tap any word to see its translation. Paid ($2.00), ad-free rewrite of the
 original Flutter "English Story" app, built with React Native (Expo, TypeScript).
 
-- Android package: `com.bsck.eng_story.pro`
+- Android package: `com.bsck.eng_story.pr`
 - iOS bundle id: `com.bsck.engstory.pro`
 - Version: 2.0.0 (versionCode 1)
 
@@ -42,7 +42,7 @@ npx expo export --platform android   # checks the JS bundle compiles
 ## Release to Google Play
 
 A free app's listing cannot be changed to paid on Google Play. That is why this is a NEW app with a NEW
-package name (`com.bsck.eng_story.pro`).
+package name (`com.bsck.eng_story.pr`).
 
 1. Build an Android App Bundle (.aab):
    - EAS: `npx eas-cli login`, then `eas build -p android --profile production`
