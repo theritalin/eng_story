@@ -2,7 +2,7 @@
 
 Sırayla Play Console ekranlarına yapıştırılacak değerler. Her şey README.md, PRIVACY.md, app.json ve src/ ile uyumludur. `[BOŞ]` ile işaretli yerleri sahibi doldurur.
 
-Paket adı: `com.bsck.eng_story.pro` - Sürüm: 2.0.0 (versionCode 1) - İzin: yalnız INTERNET.
+Paket adı: `com.bsck.eng_story.pr` - Sürüm: 2.0.0 (versionCode 1) - İzin: yalnız INTERNET.
 
 ---
 

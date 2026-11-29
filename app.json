@@ -16,7 +16,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "com.bsck.eng_story.pro",
+      "package": "com.bsck.eng_story.pr",
       "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/logo_campany.png",

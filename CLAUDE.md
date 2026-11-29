@@ -1,6 +1,6 @@
 # eng_story — proje kuralları
 
-Expo React Native (TypeScript) uygulaması: İngilizce kısa hikâyeler, kelimeye dokununca çeviri. Reklamsız, ücretli (2$) sürüm: com.bsck.eng_story.pro. Hikâyeler assets/stories.json içinde.
+Expo React Native (TypeScript) uygulaması: İngilizce kısa hikâyeler, kelimeye dokununca çeviri. Reklamsız, ücretli (2$) sürüm: com.bsck.eng_story.pr. Hikâyeler assets/stories.json içinde.
 
 Şef modeli: B — şef en güçlü modelde çalışır, danışman kullanılmaz.
 
